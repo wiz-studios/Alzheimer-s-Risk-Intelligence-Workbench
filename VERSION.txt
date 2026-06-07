@@ -1,0 +1,42 @@
+Part B Practical v5 - Dataset Requirement Fix
+
+Final v5 additions:
+- Applied dataset feedback requiring about 10,000 total rows.
+- Prepared exactly 10,000 rows across data1, data2, and data3.
+- Set aggregate split to exactly 8,000 training rows and 2,000 testing rows.
+- Preserved three different data sources: Kaggle, OASIS, and UCI DARWIN.
+- Retrained all models and regenerated metrics/metadata for the corrected dataset size.
+- Re-verified SHAP on v5 XGBoost and Random Forest models.
+- Redesigned the Streamlit UI from a technical dashboard into a guided decision-support workflow.
+- Added the new page structure: Home, Assess Risk, Understand Prediction, Evaluate Models, Trust & Transparency, and About Data.
+- Added modern card-based layout, workflow guidance, status indicators, and clearer prediction-first navigation while preserving existing v5 functionality.
+- Expanded the UI into a larger workbench-style experience with a command-center hero, system capability badges, live context metrics, page banners, command strips, workflow-map cards, model leaderboard snapshot, and responsive layout behavior.
+
+Previous v4 additions:
+- Added optional SHAP local explanations for supported tree models.
+- Added uncertainty level and uncertainty notes to prediction outputs.
+- Added calibration comparison chart across all models.
+- Added final-version documentation updates.
+
+Previous v3 changes:
+- Added dataset configuration metadata instead of assuming homogeneous dataset structure.
+- Added validated inference input alignment and basic clinical-range checks.
+- Added safer probability handling for models without predict_proba.
+- Added model recommendation based on ROC-AUC.
+- Added ROC and precision-recall curve artifacts.
+- Added model training metadata and reproducibility panel.
+- Added feature importance panel for tree-based models.
+- Added prediction history and download buttons.
+- Added risk gauge, color-coded interpretation, patient summary cards, and workflow guidance.
+- Added Brier score and calibration curve analysis.
+- Added recommendation modes for ROC-AUC, balanced metrics, sensitivity, precision, and calibration.
+- Added holdout/test-row prediction selection to reduce train-row demo leakage.
+- Added lightweight subgroup fairness/bias reporting.
+- Added local interpretation text based on top model drivers.
+
+Previous v2 changes:
+- Added manual/editable prediction input.
+- Added model comparison charts.
+- Added confusion matrix display.
+- Added clearer risk-band explanation and medical-use disclaimer.
+- Added non-technical launch file: run_app.bat.
